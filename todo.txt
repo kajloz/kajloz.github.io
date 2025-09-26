@@ -1,0 +1,114 @@
+# projects
+
+- Linux Software
+
+- Todo.txt Go Bubble Tea [TODOUI]
+
+Write a blog every Week
+- dont make things in order to like others,
+- make something for youself
+
+
+# Post Ideas
+- honors the simplicity of todo.txt
+- My Ideal Vim Workflow
+- Spit in my eyes
+- Youtube Visual Cocaine
+- Why I love todo.txt
+- Digital producst have no value
+
+# Rough Blog Structure
+
+Write like you're talking to a friend.
+
+Introduction – What is the post about? Why is it interesting?
+Main Content – The details of your story, project, or lesson.
+Conclusion – What did you learn? What’s next?
+
+
+# How to take notes
+
+Copying would not make you an artist
+when talking about text writting
+
+Topic selection
+Prose style
+Length
+Type of humor (if any)
+Level of technical detail
+Amount of supporting evidence
+Nuance
+for the same reason that making a lot of confident statements at a
+job works (gets people promoted), writing confident, 
+unqualified, statements, works (gets people readers).
+
+ People like confidence.
+ 
+ 1000 words
+ classic style
+
+ `you should start from your goals and what you're 
+ good at and go from there, not listen to somebody who's
+ going to tell you to write like them.`
+
+"omit needless words"
+
+
+## Goals
+Low up-front investment, with as little friction as possible, maybe increasing investment over time if I continue blogging
+Improve writing technique/ability with each post without worrying too much about writing quality any specific post
+Only publish when I have something I feel is worth publishing
+Write a blog that I would want to subscribe to
+Write on my own platform
+
+Breaking up what could be a single post into a bunch of smaller posts
+Clickbait titles
+Repeatedly blogging about the same topic with nothing new to say
+Not having an RSS or atom feed
+
+most influential posts have been on things I would've previously considered too obvious to write down:
+
+
+Ideas
+
+100 drafts
+
+All possible ways to get life in mars
+
+How hot summer sun is teaching me unix commands
+
+Having Tee made me a Software Developer
+
+I dont want to talk about politics.
+is saturated but dumb people in both sides
+that only want to attrack views in popular topics
+
+being willing to look stupid.
+
+be organic, follow your instincts, know your own nature
+
+Struggling to express things that you're thinking or feeling helps you understand them better.
+
+Your blog will totally suck, of course, but hey, it's your blog.
+
+that to be successful in writing, you should pick one person and write just for that person. Forget for 
+the moment that other people will be reading what you write, and just write as if you're 
+talking to that one person. It seems like good advice to me.
+
+
+todo.txt
+https://plaintext-productivity.net/1-01-why-todo-txt.html
+https://joehallenbeck.com/todo-txt-practices/
+
+
+possible Budget App
+
+
+bancolombia api
+https://developer-portal-public-sbx.apps.ambientesbc.com/documentacion/solutionsOBBtn
+https://soportedevs.bancolombia.com/hc/es-419/articles/5520302584340--Qu%C3%A9-es-OAuth
+https://www.bancolombia.com/negocios/actualizate/mercadeo-y-ventas/como-funcionan-apis-bancos-colombia
+
+Prometeo
+or 
+Belvo

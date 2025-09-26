@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<!-- saved from url=(0014)about:internet -->
+<html lang="en" class="js-loaded animations-enabled" style="--bg-color: #E0E0E0; --text-color: #1f1f1f;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Game — Leonheart</title>
+    
+
+    <meta property="og:title" content="Dario Amodei — Machines of Loving Grace">
+    <meta property="og:description" content="How AI Could Transform the World for the Better">
+    <meta property="og:url" content="https://darioamodei.com/machines-of-loving-grace">
+    <meta property="og:image" content="https://darioamodei.com/images/mlg-card.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Dario Amodei">
+    <meta name="description" content="How AI Could Transform the World for the Better">
+
+
+
+<link rel="stylesheet" id="bsfrt_frontend-css"
+    href="/assets/css/bsfrt-frontend-css.min.css"
+    media="all">
+
+    <style>
+        html {
+            visibility: hidden;
+        }
+
+        html.js-loaded {
+            visibility: visible;
+        }
+
+        header h1 a {
+            display: block;
+            width: 140px;
+            font-family: Newsreader;
+        }
+
+        .admin-bar .progress-container-top {
+			background: #093145;
+			height: 6px;
+
+		}
+
+		.progress-container-top {
+			background: #093145;
+			height: 6px;
+
+		}
+
+		.progress-container-bottom {
+			background: #1bb3ff;
+			height: 6px;
+
+		}
+
+		.progress-bar {
+			background: #5e5e5e;
+			height: 6px;
+			width: 0%;
+
+		}
+
+
+.bsf-rt-display-label {
+    display: none
+}
+
+.bsf-rt-display-label:after {
+    content: attr(prefix) !important
+}
+
+.bsf-rt-display-time:after {
+    content: attr(reading_time) !important
+}
+
+.bsf-rt-display-postfix:after {
+    content: attr(postfix) !important
+}
+
+.progress-container-top {
+    background: #093145 !important;
+    opacity: 1 !important;
+}
+
+body.menu-open .progress-container-top {
+    opacity: 0 !important
+}
+
+
+
+    </style>
+
+    <link rel="stylesheet" href="/assets/css/styles.css">
+
+    <!-- <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"> -->
+  <link rel="icon" href="/assets/favicon-dark.png" type="image/png">
+<link rel="icon" href="/assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+
+    <script>
+        (function () {
+            try {
+                const root = document.documentElement;
+                const classes = ["preload"];
+
+                if (localStorage.getItem("darkMode") === "enabled") {
+                    classes.push("dark-mode");
+                    root.style.setProperty("--bg-color", "#1f1f1f");
+                    root.style.setProperty("--text-color", "#E0E0E0");
+                }
+
+                root.classList.add(...classes);
+
+                queueMicrotask(() => {
+                    root.classList.add("js-loaded");
+                });
+            } catch (e) {
+                document.documentElement.classList.add("preload", "js-loaded");
+            }
+        })();
+    </script>
+    <script src="/assets/js/darkmode.js" defer=""></script>
+    <script src="/assets/js/toc.js" defer=""></script>
+    <script src="/assets/js/footnote.js"></script>
+</head>
+
+<body class="has-toc">
+     <header>
+        <div>
+            <h1>
+                <a href="/">Leonheart Chinchilla</a>
+            </h1>
+            <div class="header-controls">
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkModeToggle" class="toggle-input">
+                    <label for="darkModeToggle" class="toggle-label">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <button id="tocToggle">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- <header>
+        <div>
+            <h1>
+                <a href="/inside/index.html">Alpha Digital System</a>
+            </h1>
+            <div class="header-controls">
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkModeToggle" class="toggle-input">
+                    <label for="darkModeToggle" class="toggle-label">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <button id="tocToggle">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+            </div>
+        </div>
+    </header> -->
+
+    <nav id="tableOfContents" class="toc-container" aria-label="Table of contents">
+        <div class="here" style="margin-left: auto;
+    margin-right: auto;">
+
+        <div class="" style="max-width: 38.75rem">
+
+        <h2>Contents</h2>
+        <ul id="tocList"><li><a href="https://darioamodei.com/machines-of-loving-grace#basic-assumptions-and-framework" class="h2" style="opacity: 0.5;">Basic assumptions and framework</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#1-biology-and-health" class="h2" style="opacity: 0.5;">1. Biology and health</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#2-neuroscience-and-mind" class="h2" style="opacity: 0.5;">2. Neuroscience and mind</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#3-economic-development-and-poverty" class="h2" style="opacity: 0.5;">3. Economic development and poverty</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#4-peace-and-governance" class="h2" style="opacity: 0.5;">4. Peace and governance</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#5-work-and-meaning" class="h2" style="opacity: 0.5;">5. Work and meaning</a></li><li><a href="https://darioamodei.com/machines-of-loving-grace#taking-stock" class="h2" style="opacity: 0.5;">Taking stock</a></li></ul>
+        </div>
+        </div>
+
+    </nav>
+
+    <main class="content-wrapper site-main">
+      
+        <article class="content-container">
+            <section>
+                <div id="bsf_rt_marker"></div>
+            <h1>A Game<sup id="fnref:1"><a class="footnote-ref" href="https://darioamodei.com/machines-of-loving-grace#fn:1">1</a></sup></h1>
+            <h4>Sketches and Ideas for a game idea</h4>
+
+            <p class="author-date"><time datetime="2025-02-18">Frebruary 2025</time></p>
+            <p>Here I will write my brainstorm of ideas for <i>a game</i> I am planning of making</p>
+           
+           <p>I understand that all ideas initially are very ambitious, but in the prototyping I would decide what would stay and what things would be put in the archive.</p>
+            <h2 id="basic-assumptions-and-framework">Inspiration</h2>
+            <p>I am really fun of games that let the player be free in the world. games like minecraft, terraria etc... games were you can build a house take care of crops, animals. I love playing those as a kid. specially minecraft</p>
+            <p>
+                Also I really would love my game to actually teach something that be for good to the player, something scientifically, botanical and in the engineering fields, I would like to use those concepts in my game.
+            </p>
+            <p>
+                I was thinking about trying to make a top down shooter style game, inspired mostly by the style of  <b>teleglitch</b>, with gathering and placing assets in the world. like a minecraft teleglitch.
+                So the player can build a House, have pets, and defend against enemies in the night. And in the day mostly explore and gather food.
+            </p>
+            <p>
+                I recently have been interested in talks of Paul Stamets, I am facinated whole this world of fungi operates in the world. I wanted to give the character of my game, the mission of collect, grow and study types of fungi.
+            </p>
+            <p>
+                I also really liked Scavengers reign, so the world instead of teleglitch laboratories would be a open planet with different sectors with each with different species. Species that live in their own unique habitats and interact with themselfs kind of like Rain World.
+            </p>
+            <p>
+                The goal is that in 300 days you will need to build up a spaceship with all the resources necessary for the trip to the moon of the planet, were more advanced equipment is left there.
+            </p>
+            <p>
+                Also I love those kind of mechanical interactive things like the terminal in Duskers and the navigation and collection mechanisms of in other waters. I had the idea to have a scan system in my game, that would scan maps and the sourondings be for detecting enemies, spores, or help find mushrooms.
+            </p>
+            <h2 id="1-biology-and-health">Engine</h2>
+            <p>I really had that procastination of game engines. But I was analyzing what really I think I need.</p>
+            <p>In the end I have decided to start the game in Unity to make the first prototype too see if I like it, then if I see the need of making huge worlds, I would use SDL with OpenGL as Teleglitch.</p>
+        
+            
+        </section>
+      
+        
+    </article>
+    </main>
+    <!-- <script>
+        console.log(
+            "%cIf you're curious about making reliable, interpretable, and steerable AI systems, you might enjoy working with us at Anthropic. Take a look at our openings: https://anthropic.com/careers",
+            "font-family: monospace; font-size: 14px; color: #1f1f1f; background-color: #E0E0E0; padding: 5px; border-radius: 5px;",
+        );
+    </script> -->
+<div style="position: relative; z-index: 999; ">
+
+    <div id="bsf_rt_progress_bar_container" class=" progress-container-bottom"
+		style="">
+		<div class="progress-bar" id="bsf_rt_progress_bar" ></div>
+	</div>
+</div>
+
+
+    <script defer="" id="bsfrt_frontend-js-extra"
+		src="data:text/javascript;base64,CnZhciBteU9iaiA9IHsib3B0aW9uIjoiIn07Cg=="></script>
+
+
+	<script defer=""
+		src="/assets/js/bsf-rt-frontend.min.js"
+		id="bsfrt_frontend-js"></script>
+
+
+
+<div class="footnote-tooltip" style="display: none; left: 819.008px; top: 252px;"><p><sup>1</sup><a href="https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace" target="_blank">https://allpoetry.com/All-Watched-Over-By-Machines-Of-Loving-Grace</a>
+    <!-- <script src="./Dario Amodei — Machines of Loving Grace_files/footnote.js"></script> -->
+                        </p></div></body></html>
