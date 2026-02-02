@@ -18,7 +18,10 @@ function debounce(func, wait) {
 function scrollToElementWithPadding(element, padding = 120) {
   const headerHeight = document.querySelector("header").offsetHeight;
   const targetPosition = element.getBoundingClientRect().top + window.scrollY;
-  window.scrollTo(0, targetPosition - headerHeight - padding);
+   window.scrollTo({
+    top: targetPosition - headerHeight - padding,
+    behavior: "smooth", // optional: smooth scrolling
+  });
 }
 
 function highlightTarget(targetId) {
@@ -46,28 +49,68 @@ let headers = [];
 
 function updateActiveTocItem() {
   const tocList = document.getElementById("tocList");
-  let activeHeader = null;
-  let activeHeaderTop = -Infinity;
-  const isMobile = window.innerWidth <= 1076;
+  const scrollY = window.scrollY;
+  const offset = window.innerHeight * 0.3;
 
-  // Find the header closest to the middle of the viewport
-  headers.forEach((header) => {
-    const headerTop = header.getBoundingClientRect().top;
-    if (headerTop <= window.innerHeight / 2 && headerTop > activeHeaderTop) {
-      activeHeader = header;
-      activeHeaderTop = headerTop;
+  let activeHeader = null;
+
+  for (let i = 0; i < headers.length; i++) {
+    const current = headers[i];
+    const next = headers[i + 1];
+
+    const currentTop = current.getBoundingClientRect().top + window.scrollY;
+    const nextTop = next
+      ? next.getBoundingClientRect().top + window.scrollY
+      : Infinity;
+
+    if (scrollY + offset >= currentTop && scrollY + offset < nextTop) {
+      activeHeader = current;
+      break;
     }
-  });
+  }
+
+  // Special case: bottom of page
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  if (scrollY >= maxScroll) {
+    activeHeader = headers[headers.length - 1];
+  }
 
   tocList.querySelectorAll("a").forEach((link) => {
     const isActive =
-      activeHeader && link.getAttribute("href") === `#${activeHeader.id}`;
+      activeHeader &&
+      link.getAttribute("href") === `#${activeHeader.id}`;
+
     link.classList.toggle("active", isActive);
-    if (!isMobile) {
+    if (window.innerWidth > 1076) {
       link.style.opacity = isActive ? 1 : 0.5;
     }
   });
 }
+
+// function updateActiveTocItem() {
+//   const tocList = document.getElementById("tocList");
+//   let activeHeader = null;
+//   let activeHeaderTop = -Infinity;
+//   const isMobile = window.innerWidth <= 1076;
+
+//   // Find the header closest to the middle of the viewport
+//   headers.forEach((header) => {
+//     const headerTop = header.getBoundingClientRect().top;
+//     if (headerTop <= window.innerHeight / 2 && headerTop > activeHeaderTop) {
+//       activeHeader = header;
+//       activeHeaderTop = headerTop;
+//     }
+//   });
+
+//   tocList.querySelectorAll("a").forEach((link) => {
+//     const isActive =
+//       activeHeader && link.getAttribute("href") === `#${activeHeader.id}`;
+//     link.classList.toggle("active", isActive);
+//     if (!isMobile) {
+//       link.style.opacity = isActive ? 1 : 0.5;
+//     }
+//   });
+// }
 
 document.addEventListener("DOMContentLoaded", function () {
   const tocList = document.getElementById("tocList");

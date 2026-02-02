@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" class="js-loaded animations-enabled">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machines will Harvest Mars — Leonheart</title>
+
+    <meta property="og:title" content="Dario Amodei — Machines of Loving Grace">
+    <meta property="og:description" content="How AI Could Transform the World for the Better">
+    <meta property="og:url" content="https://darioamodei.com/machines-of-loving-grace">
+    <meta property="og:image" content="https://darioamodei.com/images/mlg-card.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="author" content="Dario Amodei">
+    <meta name="description" content="How AI Could Transform the World for the Better">
+
+
+
+    <link rel="stylesheet" id="bsfrt_frontend-css" href="/assets/css/bsfrt-frontend-css.min.css" media="all">
+
+    <style>
+        html {
+            visibility: hidden;
+        }
+
+        html.js-loaded {
+            visibility: visible;
+        }
+
+        header h1 a {
+            display: block;
+            width: 140px;
+            font-family: Newsreader;
+        }
+
+        .admin-bar .progress-container-top {
+            background: #093145;
+            height: 6px;
+
+        }
+
+        .progress-container-top {
+            background: #093145;
+            height: 6px;
+
+        }
+
+        .progress-container-bottom {
+            background: #1bb3ff;
+            height: 6px;
+
+        }
+
+        .progress-bar {
+            background: #5e5e5e;
+            height: 6px;
+            width: 0%;
+
+        }
+
+
+        .bsf-rt-display-label {
+            display: none
+        }
+
+        .bsf-rt-display-label:after {
+            content: attr(prefix) !important
+        }
+
+        .bsf-rt-display-time:after {
+            content: attr(reading_time) !important
+        }
+
+        .bsf-rt-display-postfix:after {
+            content: attr(postfix) !important
+        }
+
+        .progress-container-top {
+            background: #093145 !important;
+            opacity: 1 !important;
+        }
+
+        body.menu-open .progress-container-top {
+            opacity: 0 !important
+        }
+    </style>
+
+    <link rel="stylesheet" href="/assets/css/styles.css">
+
+    <!-- <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg"> -->
+    <link rel="icon" href="/assets/favicon-dark.png" type="image/png">
+    <link rel="icon" href="/assets/favicon-dark.png" type="image/png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="/assets/favicon-light.png" type="image/png" media="(prefers-color-scheme: dark)">
+
+    <script>
+        (function () {
+            try {
+                const root = document.documentElement;
+                const classes = ["preload"];
+
+                if (localStorage.getItem("darkMode") === "enabled") {
+                    classes.push("dark-mode");
+                    root.style.setProperty("--bg-color", "#1f1f1f");
+                    root.style.setProperty("--text-color", "#E0E0E0");
+                }
+
+                root.classList.add(...classes);
+
+                queueMicrotask(() => {
+                    root.classList.add("js-loaded");
+                });
+            } catch (e) {
+                document.documentElement.classList.add("preload", "js-loaded");
+            }
+        })();
+    </script>
+    <script src="/assets/js/darkmode.js" defer=""></script>
+    <script src="/assets/js/toc.js" defer=""></script>
+    <script src="/assets/js/footnote.js"></script>
+</head>
+
+<body class="has-toc">
+    <header>
+        <div>
+            <div>
+                <a style="text-decoration: none; font-size: xx-large;" href="/">←</a>
+            </div>
+            <div class="header-controls">
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkModeToggle" class="toggle-input">
+                    <label for="darkModeToggle" class="toggle-label">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <button id="tocToggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- <header>
+        <div>
+            <h1>
+                <a href="/inside/index.html">Alpha Digital System</a>
+            </h1>
+            <div class="header-controls">
+                <div class="toggle-switch">
+                    <input type="checkbox" id="darkModeToggle" class="toggle-input">
+                    <label for="darkModeToggle" class="toggle-label">
+                        <span class="toggle-slider"></span>
+                    </label>
+                </div>
+                <button id="tocToggle">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+            </div>
+        </div>
+    </header> -->
+
+    <nav id="tableOfContents" class="toc-container" aria-label="Table of contents">
+        <div class="here" style="margin-left: auto;
+    margin-right: auto;">
+
+            <div class="" style="max-width: 38.75rem">
+
+                <h2>Contents</h2>
+                <ul id="tocList">
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#basic-assumptions-and-framework"
+                            class="h2" style="opacity: 0.5;">Basic assumptions and framework</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#1-biology-and-health" class="h2"
+                            style="opacity: 0.5;">1. Biology and health</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#2-neuroscience-and-mind" class="h2"
+                            style="opacity: 0.5;">2. Neuroscience and mind</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#3-economic-development-and-poverty"
+                            class="h2" style="opacity: 0.5;">3. Economic development and poverty</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#4-peace-and-governance" class="h2"
+                            style="opacity: 0.5;">4. Peace and governance</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#5-work-and-meaning" class="h2"
+                            style="opacity: 0.5;">5. Work and meaning</a></li>
+                    <li><a href="https://darioamodei.com/machines-of-loving-grace#taking-stock" class="h2"
+                            style="opacity: 0.5;">Taking stock</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </nav>
+
+    <main class="content-wrapper site-main">
+
+        <article class="content-container" >
+            <section id="bsf_rt_marker">
+                <div id=""></div>
+                <h1>Overflora</h1>
+                <h4>Everything marks time</h4>
+                <p class="author-date"><time datetime="2026-01-12">12 January 2026</time></p>
+                <h2>One sentence core idea</h2>
+                <p>
+                    A procedural generated openworld survival top down shooter where the player explores in order to improve gear understand the realms and its creatures arquitecture.
+                </p>
+                <h2>
+                    Player fantasy
+                </h2>
+                <p>
+                    The players feels like a survivor and a alien discovering a new world, fighting unknown creatures and knowing friendly creatures in <b>The Ecosystem.</b>
+                </p>
+                <h2>Core gameplay</h2>
+                <p>
+                    Player explores, mines, crafts, farm, harvest and learns to adapt to the Ecosystem.
+                </p>
+                <p>
+                    Games expands and shows different biomes and its corresponding creatures and species.
+                </p>
+                <p>
+                    Player adapts by upgrading gear overtime to get health, strenght, food etc...
+                </p>
+                <p>
+                    The player gets reward but knowing how to survive and upgrading gear. The biomes gets altered over time.
+                </p>
+                <p>
+                    Each night night enemies would increase prescence and in day you have to be alert of other creatures, when you die you just restart in the same initial start.
+                </p>
+
+                <h2>Unique mechanic</h2>
+                <p>
+                    Map biomes can expand by their own over time, taking control of others. You learn to make trade with the natives and magic.
+                </p>
+                <h2>Genre and perspective</h2>
+                <p>
+                    Openworld survival top down shooter
+                </p>
+                <h2>Setting and tone</h2>
+                <p>
+                    It takes place in The Ecosystem a planet like earth with same characteristics for life, the player just spawns there randomly in a closed enviroment box, with a chest in front of them and a torch. Tone is like knowing you are part of a bigger test and that they are controlling you and you are just there to scape out and understand the world. like you are just days there until you are activated.
+                </p>
+                <h2>Player goal and progression</h2>
+                <p>
+                    There is no end, the player could explore infinitly The Ecosystem.
+                    The player finds a key facilty, that lets him have a chat with someone, and that someone,
+                    shows important moments of the screen of the player, the player has a set of options of chatting. At the end of a phylophical chat.
+                </p>
+                <h2>
+                    Prototype
+                </h2>
+                <p>
+                    The small initial box number down animation. and the getting out to explore in a petry pixel
+                    enviroment of Flora.
+                </p>
+             
+            </section>
+        </article>
+    <footer style="display: flex; justify-content: end;">
+        — <a href="/">Kajloz</a>
+    </footer>
+    </main>
+    
+    
+    <!-- <script>
+        console.log(
+            "%cIf you're curious about making reliable, interpretable, and steerable AI systems, you might enjoy working with us at Anthropic. Take a look at our openings: https://anthropic.com/careers",
+            "font-family: monospace; font-size: 14px; color: #1f1f1f; background-color: #E0E0E0; padding: 5px; border-radius: 5px;",
+        );
+    </script> -->
+
+    <div style="position: relative; z-index: 999; ">
+        <div id="bsf_rt_progress_bar_container" class=" progress-container-bottom">
+            <div class="progress-bar" id="bsf_rt_progress_bar"></div>
+        </div>
+    </div>
+
+    <script defer="" id="bsfrt_frontend-js-extra" src="data:text/javascript;base64,CnZhciBteU9iaiA9IHsib3B0aW9uIjoiIn07Cg=="></script>
+    <script defer="" src="/assets/js/bsf-rt-frontend.min.js" id="bsfrt_frontend-js"></script>
+</body>
+</html>

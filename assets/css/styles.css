@@ -3,10 +3,14 @@
 }
 
 ::selection {
-  background-color: #ffcc00;
-  color: #000; /* Black text */
+  background-color: #CCCCCC;
+  color: #1f1f1f; /* Black text */
 }
 
+.dark-mode ::selection {
+  background-color: #404040;
+  color: #E0E0E0;
+}
 
 
 @font-face {
@@ -912,7 +916,7 @@ footer {
 
   .main-page{
         height: 100vh;
-        font-size: 1.6rem;
+        /* font-size: 1.6rem; */
     }
 
 .main-items{
@@ -1005,7 +1009,6 @@ margin-top: 0;
   margin-left: 20px;
   border-left: 2px solid var(--text-color);
   padding-left: 30px;
-
 }
 
 .light-gray{
@@ -1064,3 +1067,19 @@ body.menu-open .progress-container-top {
     opacity: 0 !important
 }
 
+.extend{
+  max-width: 66rem; margin-left: auto; margin-right: auto; padding-left: 20px; padding-right: 20px;
+}
+
+.hr{
+  background-color: grey;
+	border: 0;
+	height: 1px;
+	margin: 2rem 0;
+}
+
+.content-container::after {
+  content: "";
+  display: block;
+  height: 150px; /* or viewport height */
+}
