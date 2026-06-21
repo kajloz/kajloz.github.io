@@ -1,5 +1,26 @@
 "use strict";
 
+(function () {
+            try {
+                const root = document.documentElement;
+                const classes = ["preload"];
+
+                if (localStorage.getItem("darkMode") === "enabled") {
+                    classes.push("dark-mode");
+                    root.style.setProperty("--bg-color", "#1f1f1f");
+                    root.style.setProperty("--text-color", "#E0E0E0");
+                }
+
+                root.classList.add(...classes);
+
+                queueMicrotask(() => {
+                    root.classList.add("js-loaded");
+                });
+            } catch (e) {
+                document.documentElement.classList.add("preload", "js-loaded");
+            }
+        })();
+        
 const DARK_MODE_COLORS = {
   dark: {
     bg: "#1E1E1E",
